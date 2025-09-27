@@ -1,0 +1,88 @@
+# WordPress Plugin Template - Git Ignore
+
+# Development files
+.vscode/
+*.bat
+test-*.php
+debug-*.php
+check-*.php
+verify-*.php
+fix-*.php
+migrate-*.php
+reset-*.php
+comprehensive-*.php
+simple-*.php
+show-*.php
+add-*.php
+create-*.php
+update-*.php
+diagnose-*.php
+t-pdf-*.php
+local-*.php
+setup-*.php
+sync-*.php
+wp-config-*.php
+deploy-*.zip
+deploy-temp/
+
+# Documentation
+*.md
+!README.md
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+*.swp
+*.swo
+*~
+
+# Composer
+vendor/
+composer.phar
+
+# Node modules (if using npm)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database files
+*.sql
+*.db
+
+# Backup files
+*.bak
+*.backup
+
+# Cache files
+cache/
+wp-content/cache/
+
+# Upload files (if any)
+uploads/
+
+# Configuration files with sensitive data
+wp-config-local.php
+.env
+.env.local
+.env.*.local
+
+# Plugin specific
+access_token.txt

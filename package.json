@@ -1,0 +1,35 @@
+{
+  "name": "your-plugin-name",
+  "version": "1.0.0",
+  "description": "WordPress Plugin Template with Development Tools",
+  "scripts": {
+    "test": "php test-plugin.php",
+    "debug": "php debug-quick.php",
+    "deploy:local": "powershell -ExecutionPolicy Bypass -File deploy-local.bat",
+    "deploy:prod": "powershell -ExecutionPolicy Bypass -File deploy-to-production.bat",
+    "deploy:git": "powershell -ExecutionPolicy Bypass -File deploy-via-git.bat",
+    "lint": "php -l your-plugin-name.php && php -l includes/class-admin.php && php -l includes/class-database.php && php -l public/class-public.php",
+    "build": "npm run lint && npm run test",
+    "commit": "git add . && git commit -m",
+    "push": "git push origin main",
+    "tag": "git tag -a",
+    "release": "npm run build && npm run deploy:git"
+  },
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "template",
+    "development"
+  ],
+  "author": "Your Name",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/your-plugin-repo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/your-plugin-repo/issues"
+  },
+  "homepage": "https://github.com/yourusername/your-plugin-repo#readme"
+}

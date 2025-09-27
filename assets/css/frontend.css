@@ -1,0 +1,140 @@
+/**
+ * Frontend Styles for Your Plugin Name
+ */
+
+.your-plugin-shortcode {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.your-plugin-shortcode h3 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.your-plugin-shortcode p {
+    margin: 10px 0;
+    color: #666;
+}
+
+.your-plugin-form {
+    max-width: 600px;
+    margin: 20px 0;
+}
+
+.your-plugin-form .form-group {
+    margin-bottom: 20px;
+}
+
+.your-plugin-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+.your-plugin-form input,
+.your-plugin-form select,
+.your-plugin-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.your-plugin-form input:focus,
+.your-plugin-form select:focus,
+.your-plugin-form textarea:focus {
+    border-color: #0073aa;
+    outline: none;
+    box-shadow: 0 0 0 1px #0073aa;
+}
+
+.your-plugin-form .button {
+    background: #0073aa;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.your-plugin-form .button:hover {
+    background: #005a87;
+}
+
+.your-plugin-form .button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.your-plugin-message {
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+
+.your-plugin-message.success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.your-plugin-message.error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.your-plugin-message.warning {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    color: #856404;
+}
+
+/* Loading states */
+.your-plugin-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.your-plugin-spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .your-plugin-shortcode {
+        padding: 15px;
+    }
+    
+    .your-plugin-form {
+        max-width: 100%;
+    }
+    
+    .your-plugin-form input,
+    .your-plugin-form select,
+    .your-plugin-form textarea {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+}

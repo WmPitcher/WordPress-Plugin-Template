@@ -1,0 +1,88 @@
+/**
+ * Admin Styles for Your Plugin Name
+ */
+
+.your-plugin-admin {
+    max-width: 1200px;
+}
+
+.your-plugin-admin .card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.your-plugin-admin .form-table th {
+    width: 200px;
+    padding: 20px 10px 20px 0;
+    font-weight: 600;
+}
+
+.your-plugin-admin .form-table td {
+    padding: 15px 10px;
+}
+
+.your-plugin-admin .description {
+    color: #666;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+.your-plugin-admin .button-primary {
+    background: #0073aa;
+    border-color: #0073aa;
+    color: #fff;
+}
+
+.your-plugin-admin .button-primary:hover {
+    background: #005a87;
+    border-color: #005a87;
+}
+
+.your-plugin-admin .notice {
+    padding: 12px;
+    margin: 15px 0;
+    border-left: 4px solid;
+}
+
+.your-plugin-admin .notice.notice-success {
+    border-left-color: #46b450;
+    background: #ecf7ed;
+}
+
+.your-plugin-admin .notice.notice-error {
+    border-left-color: #dc3232;
+    background: #fbeaea;
+}
+
+.your-plugin-admin .notice.notice-warning {
+    border-left-color: #ffb900;
+    background: #fff8e5;
+}
+
+.your-plugin-admin .loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.your-plugin-admin .spinner {
+    float: none;
+    margin: 0 10px;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .your-plugin-admin .form-table th,
+    .your-plugin-admin .form-table td {
+        display: block;
+        width: 100%;
+        padding: 10px 0;
+    }
+    
+    .your-plugin-admin .form-table th {
+        font-weight: 600;
+        border-bottom: none;
+    }
+}
